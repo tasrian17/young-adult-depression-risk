@@ -85,6 +85,15 @@ def test_select_files_exact_names_only():
     assert picked == {"DPQ": "P_DPQ", "SLQ": "P_SLQ", "SMQ": "P_SMQ", "RXQ_RX": "P_RXQ_RX"}
 
 
+def test_select_files_bpq_exact_name():
+    """BPQ (added at Checkpoint 2) matches only P_BPQ, not look-alikes."""
+    row = {"description": "", "data_url": "", "doc_url": "", "date_published": ""}
+    listing = {"P_BPQ": row, "P_BPQ_R": row, "P_BPQX": row, "P_BPX": row}
+    cycle = config.CYCLES_BY_NAME["2017-2020"]
+    picked = [r["file"] for r in download.select_files(listing, cycle, "Questionnaire")]
+    assert picked == ["P_BPQ"]
+
+
 def test_select_files_crp_is_not_hscrp():
     """Looking for CRP must not match HSCRP_I."""
     listing = load_listing("listing_laboratory_2015-2016.html")

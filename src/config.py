@@ -16,6 +16,13 @@ MANIFEST_PATH = DATA_DIR / "nhanes_manifest.csv"
 AVAILABILITY_PATH = DATA_DIR / "nhanes_availability.csv"
 FILE_SUMMARY_PATH = DATA_DIR / "nhanes_file_summary.csv"
 REVISIONS_LOG_PATH = DATA_DIR / "nhanes_revisions.log"
+DOC_MANIFEST_PATH = DATA_DIR / "nhanes_doc_manifest.csv"
+CODEBOOK_DIR = DATA_DIR / "codebook"
+PROCESSED_DIR = DATA_DIR / "processed"
+RESULTS_DIR = REPO_ROOT / "results"
+TABLES_DIR = RESULTS_DIR / "tables"
+FIGURES_DIR = RESULTS_DIR / "figures"
+DOCS_DIR = REPO_ROOT / "docs"
 
 CDC_BASE_URL = "https://wwwn.cdc.gov"
 CDC_LISTING_URL = CDC_BASE_URL + "/nchs/nhanes/search/datapage.aspx"
@@ -71,7 +78,7 @@ COMPONENTS_BY_PAGE = {
     "Demographics": ("DEMO",),
     "Questionnaire": (
         "DPQ", "SLQ", "SMQ", "ALQ", "PAQ", "MCQ", "DIQ", "HIQ", "HUQ",
-        "FSQ", "RXQ_RX",
+        "FSQ", "RXQ_RX", "BPQ",
     ),
     "Examination": ("BMX", "BPX", "BPXO"),
     "Laboratory": ("GHB", "TCHOL", "HSCRP", "CRP"),

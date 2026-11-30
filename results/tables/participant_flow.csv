@@ -1,0 +1,67 @@
+cycle,period,step,label,n_all_ages_or_adults,n_18_25,pos10_adults,pos10_18_25
+2005-2006,earlier,1_interviewed,Interviewed (all ages),10348,,,
+2005-2006,earlier,2_examined,Examined in the MEC (all ages),9950,,,
+2005-2006,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",5334,1184.0,,
+2005-2006,earlier,4_answered,Answered at least one PHQ-9 item,4836,1066.0,,
+2005-2006,earlier,5_complete,All nine PHQ-9 items valid,4799,1065.0,297.0,58.0
+2005-2006,earlier,6_complete_main,Also complete on all main predictors,3731,397.0,229.0,20.0
+2007-2008,earlier,1_interviewed,Interviewed (all ages),10149,,,
+2007-2008,earlier,2_examined,Examined in the MEC (all ages),9762,,,
+2007-2008,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",5995,809.0,,
+2007-2008,earlier,4_answered,Answered at least one PHQ-9 item,5447,743.0,,
+2007-2008,earlier,5_complete,All nine PHQ-9 items valid,5415,743.0,523.0,64.0
+2007-2008,earlier,6_complete_main,Also complete on all main predictors,4560,410.0,430.0,33.0
+2009-2010,earlier,1_interviewed,Interviewed (all ages),10537,,,
+2009-2010,earlier,2_examined,Examined in the MEC (all ages),10253,,,
+2009-2010,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",6360,931.0,,
+2009-2010,earlier,4_answered,Answered at least one PHQ-9 item,5573,825.0,,
+2009-2010,earlier,5_complete,All nine PHQ-9 items valid,5546,824.0,523.0,72.0
+2009-2010,earlier,6_complete_main,Also complete on all main predictors,4688,488.0,447.0,45.0
+2011-2012,earlier,1_interviewed,Interviewed (all ages),9756,,,
+2011-2012,earlier,2_examined,Examined in the MEC (all ages),9338,,,
+2011-2012,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",5615,913.0,,
+2011-2012,earlier,4_answered,Answered at least one PHQ-9 item,4949,831.0,,
+2011-2012,earlier,5_complete,All nine PHQ-9 items valid,4925,829.0,440.0,61.0
+2011-2012,earlier,6_complete_main,Also complete on all main predictors,4377,729.0,391.0,54.0
+2013-2014,earlier,1_interviewed,Interviewed (all ages),10175,,,
+2013-2014,earlier,2_examined,Examined in the MEC (all ages),9813,,,
+2013-2014,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",5924,923.0,,
+2013-2014,earlier,4_answered,Answered at least one PHQ-9 item,5397,856.0,,
+2013-2014,earlier,5_complete,All nine PHQ-9 items valid,5372,855.0,511.0,58.0
+2013-2014,earlier,6_complete_main,Also complete on all main predictors,4838,753.0,446.0,48.0
+2015-2016,earlier,1_interviewed,Interviewed (all ages),9971,,,
+2015-2016,earlier,2_examined,Examined in the MEC (all ages),9544,,,
+2015-2016,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",5735,786.0,,
+2015-2016,earlier,4_answered,Answered at least one PHQ-9 item,5164,721.0,,
+2015-2016,earlier,5_complete,All nine PHQ-9 items valid,5134,720.0,415.0,58.0
+2015-2016,earlier,6_complete_main,Also complete on all main predictors,4465,611.0,359.0,51.0
+2017-2020,pre_pandemic,1_interviewed,Interviewed (all ages),15560,,,
+2017-2020,pre_pandemic,2_examined,Examined in the MEC (all ages),14300,,,
+2017-2020,pre_pandemic,3_adult,"Examined, aged 18+ (all have a DPQ record)",8965,1180.0,,
+2017-2020,pre_pandemic,4_answered,Answered at least one PHQ-9 item,8306,1111.0,,
+2017-2020,pre_pandemic,5_complete,All nine PHQ-9 items valid,8276,1108.0,767.0,117.0
+2017-2020,pre_pandemic,6_complete_main,Also complete on all main predictors,6920,896.0,621.0,99.0
+2021-2023,recent,1_interviewed,Interviewed (all ages),11933,,,
+2021-2023,recent,2_examined,Examined in the MEC (all ages),8860,,,
+2021-2023,recent,3_adult,"Examined, aged 18+ (all have a DPQ record)",6337,643.0,,
+2021-2023,recent,4_answered,Answered at least one PHQ-9 item,5519,575.0,,
+2021-2023,recent,5_complete,All nine PHQ-9 items valid,5455,574.0,723.0,136.0
+2021-2023,recent,6_complete_main,Also complete on all main predictors,4578,461.0,601.0,110.0
+period total,earlier,1_interviewed,Interviewed (all ages),60936,,,
+period total,earlier,2_examined,Examined in the MEC (all ages),58660,,,
+period total,earlier,3_adult,"Examined, aged 18+ (all have a DPQ record)",34963,5546.0,,
+period total,earlier,4_answered,Answered at least one PHQ-9 item,31366,5042.0,,
+period total,earlier,5_complete,All nine PHQ-9 items valid,31191,5036.0,2709.0,371.0
+period total,earlier,6_complete_main,Also complete on all main predictors,26659,3388.0,2302.0,251.0
+period total,pre_pandemic,1_interviewed,Interviewed (all ages),15560,,,
+period total,pre_pandemic,2_examined,Examined in the MEC (all ages),14300,,,
+period total,pre_pandemic,3_adult,"Examined, aged 18+ (all have a DPQ record)",8965,1180.0,,
+period total,pre_pandemic,4_answered,Answered at least one PHQ-9 item,8306,1111.0,,
+period total,pre_pandemic,5_complete,All nine PHQ-9 items valid,8276,1108.0,767.0,117.0
+period total,pre_pandemic,6_complete_main,Also complete on all main predictors,6920,896.0,621.0,99.0
+period total,recent,1_interviewed,Interviewed (all ages),11933,,,
+period total,recent,2_examined,Examined in the MEC (all ages),8860,,,
+period total,recent,3_adult,"Examined, aged 18+ (all have a DPQ record)",6337,643.0,,
+period total,recent,4_answered,Answered at least one PHQ-9 item,5519,575.0,,
+period total,recent,5_complete,All nine PHQ-9 items valid,5455,574.0,723.0,136.0
+period total,recent,6_complete_main,Also complete on all main predictors,4578,461.0,601.0,110.0

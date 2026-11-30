@@ -117,3 +117,50 @@ At Checkpoint 3 I will propose the search sources for the paper audit. If Google
 **D31. Kaggle access date confirmed.**
 You confirmed that you checked the Kaggle page on 26 November 2026, the date used in `related_work.md` reference 22 and in the manifest.
 
+
+## Checkpoint 2 (harmonization, participant flow, sample sizes)
+
+**D32. BPQ files added to the downloads.**
+You chose this at planning. `BPQ` is now in the questionnaire components, so 8 more files are downloaded (142 in total). The manifest gained only the 8 new rows; the 134 existing files were downloaded again in this fresh session and matched their recorded checksums byte for byte. A test checks that `BPQ` matches only the exact CDC name.
+
+**D33. Blood pressure: self-report in the main model, measured BP within periods only.**
+You chose this. Measured BP changes method (auscultatory `BPX` to oscillometric `BPXO`) at the 2017 period boundary, so any method difference is confounded with period. Self-reported hypertension (`BPQ020`) has the same wording, codes and 16+ target in all eight cycles and is the main-model measure. Mean measured BP is harmonized with its method recorded, for secondary within-period use only, never across periods or in the transfer model. I did not read the NCHS comparison study (Ostchega et al. 2021) cited in BPXO_L, so it is mentioned but not cited for any result. Alternative: keep measured BP in the main model with a method flag. Rejected because the flag would be identical to the period indicator.
+
+**D34. CRP and other labs are secondary.**
+You chose this. CRP is not measured in 2011-2014 and its assay changes (mg/dL to high-sensitivity mg/L). hs-CRP is harmonized for 2015-2023; 2005-2010 CRP is kept as a separate column and never pooled with it. Glycohemoglobin and total cholesterol are harmonized for a secondary "with biomarkers" model only, because 2021-2023 lab analyses need the phlebotomy weight `WTPH2YR`. The main model keeps one MEC weight per period. `LBXGH = 0` in 2021-2023 ("No Lab Result") is set to missing.
+
+**D35. Ages 18-19: harmonize and flag; handling decided at Checkpoint 3.**
+You chose this. Smoking for 18-19 year olds in 2005-2012 comes from youth ACASI questions, and `smoke_def` records which definition applies. Alcohol for 18-19 year olds in 2005-2010 is coded `not_asked_age` (1,038 young adults with a complete PHQ-9). The youth alcohol file (public only for 2009-2010) is not used. Checkpoint 3 decides between multiple imputation and a 20-25 sensitivity analysis for these gaps.
+
+**D36. Sleep: method change dated to 2015, rounding rule fixed, cross-period caution.**
+The CDC notes show that sleep hours were asked directly in 2005-2014, then derived from bed and wake times from 2015 (rounded to half hours), with a wording change in 2017. My plan had dated the switch to 2017 because the SLQ_I question-text field still shows the old question. Following your addition, harmonization.md and the generated table state that cross-period sleep comparisons mix real change with the method change. Bands are applied to the value as reported (half hours fall to the lower band, the same as rounding down). Rounding half up is the pre-stated alternative. Both have unit tests. The break is large: weighted long sleep (9 hours or more) is 8.3% in 2013-2014 and 21.8% in 2015-2016. A proposal for Aim 3 is due at Checkpoint 3.
+
+**D37. Trouble sleeping (`SLQ050`) is development-only.**
+Absent in 2021-2023. As you noted, the recent-period sleep ablation can only use sleep hours. Listed as a Checkpoint 3 decision.
+
+**D38. The 2021-2023 language rule cannot be its own flow step.**
+DEMO_L has no language, interpreter or proxy variables, and DPQ_L says nothing more. The flow shows "answered at least one PHQ-9 item" as a step in every period, and `no_phq_answers.csv` breaks down the non-answers by interpreter and proxy (to 2017-March 2020), birthplace (from 2011) and Hispanic origin. Data Brief 527's statement that "about 89%" answered in English or Spanish is quoted.
+
+**D39. Weight rescaling follows the NHANES weighting tutorial.**
+Each release's weight is multiplied by its years over the total years combined: 2/12 within 2005-2016, and 2/17.2 or 3.2/17.2 when all periods are pooled (tutorial example 5). Unit tests reproduce the tutorial's 2/5.2 and 3.2/5.2 example. NCHS's caution about combining 2021-2023 with earlier cycles is recorded with the pooled weight.
+
+**D40. The codebook catalog is the verification backbone.**
+Every CDC documentation page is saved, checksummed (`data/nhanes_doc_manifest.csv`) and parsed into `data/codebook/` (committed, 2.5 MB). Tests check that every source variable exists where used, that the declared refused and don't know codes equal CDC's labels in each cycle, and that data counts equal codebook counts. The second test found that `ALQ140Q` uses 7777/9999 in 2005-2008, so missing codes can now differ by cycle.
+
+**D41. SAS transport zeros are fixed on read.**
+`pandas.read_sas` returns 0 as about 5.4e-79. `src/nhanes_io.py` sets these to exactly 0 before any recode.
+
+**D42. Physical activity is harmonized at the concept level.**
+"Any moderate or vigorous leisure-time activity" from three instruments (2005-2006, 2007-2020, 2021-2023), labelled `concept`. Whether to keep 2005-2006 for this feature is a Checkpoint 3 decision.
+
+**D43. Excluded and deferred items.**
+`HUQ090` (mental health professional, past 12 months) is never a model feature; its 2021-2023 wording also changes. Self-rated health is secondary (7.6 ablation only). Education and marital status are descriptive only (20+). Antidepressant use is deferred to Checkpoint 5 (D15).
+
+**D44. Processed Parquet files are committed.**
+Six files, 4 MB in total (limit 50 MB), byte-identical on rerun. A test enforces the size limit.
+
+**D45. Data Brief 527 check is weighted prevalence only.**
+As you asked. For 2021-2023 our counts and weighted PHQ-9 ≥ 10 prevalence equal the published table exactly in all nine adult age-by-sex groups. No feature-outcome association was computed in any period.
+
+**D46. Response rates recorded from NCHS tables.**
+`data/reference/nhanes_response_rates.csv` is parsed by script from the NCHS PDFs (URLs and SHA-256 recorded). The 2021-2023 table gives 34.5% (interview) and 25.6% (exam). The brief overview cited at Checkpoint 1 gives 34.6% and 25.7%. Both are reported.
