@@ -5,9 +5,9 @@ PYTHON ?= python3
 MANIFEST := data/nhanes_manifest.csv
 FETCH_FLAGS := $(if $(ACCEPT_REVISIONS),--accept-revisions,)
 
-.PHONY: all data manifest fetch verify test install
+.PHONY: all data manifest fetch verify codebooks harmonize flow docs test install
 
-all: data test
+all: data codebooks harmonize flow docs test
 
 install:
 	$(PYTHON) -m pip install -r requirements.txt
@@ -25,6 +25,23 @@ manifest:
 data: $(MANIFEST)
 	$(PYTHON) -m src.download fetch $(FETCH_FLAGS)
 	$(PYTHON) -m src.download verify
+
+# CDC documentation pages (skipped if saved) parsed into data/codebook/.
+codebooks: data
+	$(PYTHON) -m src.codebook fetch
+	$(PYTHON) -m src.codebook parse
+
+# Harmonized Parquet files, one per period, in data/processed/.
+harmonize: codebooks
+	$(PYTHON) -m src.harmonize
+
+# Participant flow, sample sizes, missingness and pipeline checks.
+flow: harmonize
+	$(PYTHON) -m src.flow
+
+# Generated harmonization table and data dictionary.
+docs: codebooks
+	$(PYTHON) -m src.report_harmonization
 
 test:
 	$(PYTHON) -m pytest -q tests

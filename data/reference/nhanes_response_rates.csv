@@ -1,0 +1,25 @@
+cycle,age_group,screened_n,interviewed_n,interview_rr_pct,examined_n,exam_rr_pct,source_url,source_sha256,accessed
+2005-2006,all ages,12862,10348,80.45,9950,77.36,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0506MF.pdf,00f2c02344341d8388c1b73bfca7892f9367721615f15618611a015f35828435,2026-11-26
+2005-2006,16-19,1372,1160,84.55,1118,81.49,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0506MF.pdf,00f2c02344341d8388c1b73bfca7892f9367721615f15618611a015f35828435,2026-11-26
+2005-2006,20-29,1314,1067,81.20,1021,77.70,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0506MF.pdf,00f2c02344341d8388c1b73bfca7892f9367721615f15618611a015f35828435,2026-11-26
+2007-2008,all ages,12943,10149,78.4,9762,75.4,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0708MF.pdf,f8f54bb66074c426ae3eaaee57cf3255125568fb59aa5f86c21d8778df33d41f,2026-11-26
+2007-2008,16-19,709,611,86.2,600,84.6,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0708MF.pdf,f8f54bb66074c426ae3eaaee57cf3255125568fb59aa5f86c21d8778df33d41f,2026-11-26
+2007-2008,20-29,1157,898,77.6,867,74.9,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0708MF.pdf,f8f54bb66074c426ae3eaaee57cf3255125568fb59aa5f86c21d8778df33d41f,2026-11-26
+2009-2010,all ages,13272,10537,79.4,10253,77.3,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0910.pdf,d1cecd15c40cc3fc3a307cc7f3b64ce3a127a570c2b7cf6b5d26046ad7c2e91c,2026-11-26
+2009-2010,16-19,757,671,88.6,658,86.9,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0910.pdf,d1cecd15c40cc3fc3a307cc7f3b64ce3a127a570c2b7cf6b5d26046ad7c2e91c,2026-11-26
+2009-2010,20-29,1304,1041,79.8,1022,78.4,https://wwwn.cdc.gov/nchs/data/ResponseRates/RRT0910.pdf,d1cecd15c40cc3fc3a307cc7f3b64ce3a127a570c2b7cf6b5d26046ad7c2e91c,2026-11-26
+2011-2012,all ages,13431,9756,72.6,9338,69.5,https://wwwn.cdc.gov/nchs/data/ResponseRates/rrt1112.pdf,0d9ef228e746024147ac381083e1eb9f0f7304482aeb49f2f312cb7b5325477d,2026-11-26
+2011-2012,16-19,814,615,75.6,600,73.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/rrt1112.pdf,0d9ef228e746024147ac381083e1eb9f0f7304482aeb49f2f312cb7b5325477d,2026-11-26
+2011-2012,20-29,1409,994,70.5,954,67.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/rrt1112.pdf,0d9ef228e746024147ac381083e1eb9f0f7304482aeb49f2f312cb7b5325477d,2026-11-26
+2013-2014,all ages,14332,10175,71.0,9813,68.5,https://wwwn.cdc.gov/nchs/data/ResponseRates/2013_2014_response_rates.pdf,e974dfd15229e5eb310a1bf89e06c93e77828f25b7f0afe7427eb3a5d446e1d2,2026-11-26
+2013-2014,16-19,878,695,79.2,678,77.2,https://wwwn.cdc.gov/nchs/data/ResponseRates/2013_2014_response_rates.pdf,e974dfd15229e5eb310a1bf89e06c93e77828f25b7f0afe7427eb3a5d446e1d2,2026-11-26
+2013-2014,20-29,1338,956,71.4,919,68.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/2013_2014_response_rates.pdf,e974dfd15229e5eb310a1bf89e06c93e77828f25b7f0afe7427eb3a5d446e1d2,2026-11-26
+2015-2016,all ages,15327,9971,61.3,9544,58.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/2015-2016_response_rates.pdf,91f619acde3002842a741504e48a4c7df6385545fe665ecdab960eff2e7acb31,2026-11-26
+2015-2016,16-19,858,608,66.8,589,64.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/2015-2016_response_rates.pdf,91f619acde3002842a741504e48a4c7df6385545fe665ecdab960eff2e7acb31,2026-11-26
+2015-2016,20-29,1577,974,58.2,931,55.7,https://wwwn.cdc.gov/nchs/data/ResponseRates/2015-2016_response_rates.pdf,91f619acde3002842a741504e48a4c7df6385545fe665ecdab960eff2e7acb31,2026-11-26
+2017-2020,all ages,27066,15560,51.0,14300,46.9,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-2017-2020-Response%20Rates-2017-March2020.pdf,35182fc81d244e28edbfb07af13a7a9c88fc09d1618122ebba52d89a926727a9,2026-11-26
+2017-2020,16-19,1573,963,54.3,901,50.8,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-2017-2020-Response%20Rates-2017-March2020.pdf,35182fc81d244e28edbfb07af13a7a9c88fc09d1618122ebba52d89a926727a9,2026-11-26
+2017-2020,20-29,2614,1378,46.8,1270,43.1,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-2017-2020-Response%20Rates-2017-March2020.pdf,35182fc81d244e28edbfb07af13a7a9c88fc09d1618122ebba52d89a926727a9,2026-11-26
+2021-2023,all ages,22660,11933,34.5,8860,25.6,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-August-2021-August-2023-Response-Rates.pdf,dd9b1247436ca256da0781f43474edfbaf5bc365f218e37ffb7dcb27f880ed7e,2026-11-26
+2021-2023,16-19,1400,692,32.4,551,25.8,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-August-2021-August-2023-Response-Rates.pdf,dd9b1247436ca256da0781f43474edfbaf5bc365f218e37ffb7dcb27f880ed7e,2026-11-26
+2021-2023,20-29,2044,904,29.0,654,21.0,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-August-2021-August-2023-Response-Rates.pdf,dd9b1247436ca256da0781f43474edfbaf5bc365f218e37ffb7dcb27f880ed7e,2026-11-26
